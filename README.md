@@ -1,4 +1,4 @@
-# 🤖 Chatbot IA
+# Chatbot IA
 
 Un chatbot conversationnel utilisant l'API Gemini de Google.
 
